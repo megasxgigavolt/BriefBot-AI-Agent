@@ -7,7 +7,7 @@ BriefBot is an automation assistant that pulls candidate data from Airtable, sum
 * 🧠 Summarizes new candidates, missed interviews, follow-ups, and top fits
 * 🔗 Connects Airtable → OpenAI → Slack
 * 💬 Delivers summaries straight into Slack
-* 🌱 Lightweight, fast, free (OpenAI pay-as-you-go)
+* 🌱 Lightweight, fast, free (OpenAI pay-as-you-go) 
 
 ## ⚙️ Setup Instructions
 
